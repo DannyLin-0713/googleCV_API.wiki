@@ -16,6 +16,6 @@ Detect the worldwide landmark in the selected image. Such as Musée du Louvre, S
 Detect the logo in the selected image. Such as apple, amazon, google.....
 <br>
 <br>
-[3. Content Safe Detection](https://github.com/DannyLin-0713/googleCV_API/wiki/3.-Content-Safe-Check-application-demosntration-(googleCV-API))
+[3. Content Safe Detection (application demonstration)](https://github.com/DannyLin-0713/googleCV_API/wiki/3.-Content-Safe-Check-application-demosntration-(googleCV-API))
 <br>
 Detect the unsuitable conponents in the selected image, such as porn, violence, drug.....
