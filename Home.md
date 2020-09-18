@@ -19,3 +19,8 @@ Detect the logo in the selected image. Such as apple, amazon, google.....
 [3. Content Safe Detection (application demonstration)](https://github.com/DannyLin-0713/googleCV_API/wiki/3.-Content-Safe-Check-application-demosntration-(googleCV-API))
 <br>
 Detect the unsuitable conponents in the selected image, such as porn, violence, drug.....
+<br>
+<br>
+[4. Face Emotion Detection (application demonstration)](https://github.com/DannyLin-0713/googleCV_API/wiki/4.-Face-Emotion-Detection-(googleCV-API))
+<br>
+Detect the face in the image then return the emotion feature of that face
