@@ -1,6 +1,6 @@
 Welcome to the googleCV_python wiki!
 <br>
-You can view the logic of APIscript of different google CV APIs functions
+You can view the logic of script to send request and interact with googleCV API
 <br>
 <br>
 **Land Mark Detection WIKI-page** demonstrate the whole script logic, other scripts are based on same logic but do some small edition
