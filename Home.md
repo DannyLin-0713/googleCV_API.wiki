@@ -2,8 +2,20 @@ Welcome to the googleCV_python wiki!
 <br>
 You can view the logic of APIscript of different google CV APIs functions
 <br>
-Land Mark Detection demonstrate the whole script logic, other scripts are based on same logic
+<br>
+Land Mark Detection WIKI-page demonstrate the whole script logic, other scripts are based on same logic but to some small edition
+<br>
 <br>
 [1. Land Mark Detection (Whole logic)](https://github.com/DannyLin-0713/googleCV_python/wiki/1.-Land-Mark-Detection-script-(googleCV-API))
 <br>
+Detect the worldwide landmark in the selected image. Such as Musée du Louvre, Statue of Liberty or Taipei 101....
+<br>
+<br>
 [2. Logo Detection (application demonstration)](https://github.com/DannyLin-0713/googleCV_python/wiki/2.-Logo-Detection-application-demosntration-(googleCV-API))
+<br>
+Detect the logo in the selected image. Such as apple, amazon, google.....
+<br>
+<br>
+[3. Content Safe Detection](https://github.com/DannyLin-0713/googleCV_API/wiki/3.-Content-Safe-Check-application-demosntration-(googleCV-API))
+<br>
+Detect the unsuitable conponents in the selected image, such as porn, violence, drug.....
