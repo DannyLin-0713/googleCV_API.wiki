@@ -3,7 +3,7 @@ Welcome to the googleCV_python wiki!
 You can view the logic of APIscript of different google CV APIs functions
 <br>
 <br>
-Land Mark Detection WIKI-page demonstrate the whole script logic, other scripts are based on same logic but to some small edition
+**Land Mark Detection WIKI-page** demonstrate the whole script logic, other scripts are based on same logic but do some small edition
 <br>
 <br>
 [1. Land Mark Detection (Whole logic)](https://github.com/DannyLin-0713/googleCV_python/wiki/1.-Land-Mark-Detection-script-(googleCV-API))
